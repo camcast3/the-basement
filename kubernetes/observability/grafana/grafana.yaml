@@ -151,7 +151,7 @@ data:
   plex-container: "https://raw.githubusercontent.com/timothystewart6/plex-monitoring-stack/5de53e45ec10956f179a027c3d9279c82fdd529c/grafana/provisioning/dashboards/container.json"
   plex-thermals: "https://raw.githubusercontent.com/timothystewart6/plex-monitoring-stack/5de53e45ec10956f179a027c3d9279c82fdd529c/grafana/provisioning/dashboards/thermals.json"
   plex-media-server: "https://raw.githubusercontent.com/timothystewart6/plex-monitoring-stack/5de53e45ec10956f179a027c3d9279c82fdd529c/grafana/provisioning/dashboards/media-server.json"
-  jellyfin: "https://raw.githubusercontent.com/rebelcore/jellyfin_grafana/d544c799c497eda58c704aca6e045a5de9eeb73f/dashboards/jellyfin.json"
+  jellyfin: "https://raw.githubusercontent.com/rebelcore/jellyfin_grafana/a14c4a046160f861a93e4a847bb1916f715ccaa2/dashboards/jellyfin.json"
 ---
 # Datasource overrides for external dashboards. Each key must match a
 # dashboard name from the registry above. Values are find=replace pairs
